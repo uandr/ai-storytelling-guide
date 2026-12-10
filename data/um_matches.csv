@@ -1,0 +1,176 @@
+poi_id,entity,slug,um_name,dist_m,name_sim,poi,accepted
+POI_001,places,krasnaya-ploshchad,Красная площадь,152.0,1.0,Красная площадь,True
+POI_002,houses,moskovskiy-kreml,Московский Кремль,164.0,1.0,Московский Кремль,True
+POI_004,houses,bolshoy-teatr,Большой театр,7.0,1.0,Большой театр,True
+POI_005,places,luzhniki,Лужники,33.0,1.0,Лужники,True
+POI_006,houses,khram-khrista-spasitelya-volhonka,Храм Христа Спасителя,14.0,1.0,Храм Христа Спасителя,True
+POI_007,houses,pamyatnik_usypalnitsa_quot_mavzoley_lenina_quot,Памятник-усыпальница «Мавзолей Ленина»,22.0,0.9,Мавзолей Ленина,True
+POI_009,houses,ostankinskaya-telebashnya,Останкинская телебашня,4.0,1.0,Останкинская телебашня,True
+POI_011,houses,tretyakovskaya_galereya,Третьяковская галерея,20.0,1.0,Государственная Третьяковская галерея,True
+POI_013,museums,gosudarstvennyy_muzey_izobrazitelnykh_iskusstv_imeni_a_s_pushkina_otdel_lichnykh_kollektsiy,Государственный музей изобразительных искусств имени А. С. Пушкина. Отдел личных коллекций,92.0,0.9,Государственный музей изобразительных искусств имени А. С. Пушкина,True
+POI_014,houses,novodevichiy_monastyr,Новодевичий монастырь,39.0,1.0,Новодевичий монастырь,True
+POI_016,monuments,tsar-pushka,Царь-пушка,3.0,1.0,Царь-пушка,True
+POI_017,houses,tserkov-vozneseniya-gospodnya-ansambl-usadby-kolomenskoe,"Церковь Вознесения Господня, ансамбль усадьбы Коломенское",249.0,0.9,Коломенское,True
+POI_018,monuments,tsar-kolokol,Царь-колокол,11.0,1.0,Царь-колокол,True
+POI_019,houses,uspenskiy-sobor,Успенский собор,24.0,1.0,Успенский собор,True
+POI_020,houses,gosudarstvennyy-istoricheskiy-muzey,Государственный исторический музей,49.0,1.0,Государственный исторический музей,True
+POI_021,places,moskovskiy_zoopark,Московский зоопарк,105.0,1.0,Московский зоопарк,True
+POI_023,houses,dom-pravitelstva-rossiyskoy-federatsii-belyy-dom,"Дом правительства Российской Федерации (""Белый дом"")",62.0,1.0,Дом правительства РФ,True
+POI_024,houses,rabochiy-i-kolkhoznitsa,Скульптура «Рабочий и колхозница»,19.0,0.9,Рабочий и колхозница,True
+POI_028,houses,arkhangelskiy-sobor,Архангельский собор,9.0,1.0,Архангельский собор,True
+POI_030,houses,stantsiya-metro-komsomolskaya-radialnaya,Станция метро «Комсомольская» (радиальная),226.0,0.9,Комсомольская,True
+POI_031,places,krivoarbatskiy-pereulok,Кривоарбатский переулок,77.0,0.9,Арбат,False
+POI_032,places,tsentralnyy-park-kultury-i-otdykha-im-gorkogo,Центральный Парк культуры и отдыха имени М.Горького,98.0,0.98,Центральный парк культуры и отдыха им. Горького,True
+POI_033,houses,bolshoy-kremlevskiy-dvorets,Большой Кремлёвский дворец — Императорские покои,174.0,0.9,Большой Кремлёвский дворец,True
+POI_034,houses,stantsiya_novoslobodskaya,Станция метро «Новослободская»,20.0,0.9,Новослободская,True
+POI_035,houses,leningradskiy_vokzal,Ленинградский вокзал,48.0,1.0,Ленинградский вокзал,True
+POI_036,houses,oruzheynaya-palata,Оружейная палата,12.0,1.0,Оружейная палата,True
+POI_037,places,vorobyevy-gory,Воробьёвы горы,112.0,1.0,Воробьёвы горы,True
+POI_038,houses,blagoveshchenskiy-sobor,Благовещенский собор,31.0,1.0,Благовещенский собор,True
+POI_039,houses,malyy-teatr,Малый театр,7.0,1.0,Малый театр,True
+POI_040,houses,spasskaya-bashnya,Спасская башня,19.0,1.0,Спасская башня,True
+POI_042,houses,kazanskiy_sobor,Казанский собор,5.0,1.0,Казанский собор на Красной площади,True
+POI_043,houses,shukhovskaya-bashnya,Шуховская башня,28.0,1.0,Шуховская башня,True
+POI_044,houses,stantsiya_metro_ploshchad_revolyutsii,Станция метро «Площадь Революции»,131.0,0.9,Площадь Революции,True
+POI_045,monuments,mogila-neizvestnogo-soldata,Могила Неизвестного Солдата,7.0,1.0,Могила Неизвестного Солдата,True
+POI_046,houses,belorusskiy_vokzal,Белорусский вокзал,34.0,1.0,Белорусский вокзал,True
+POI_047,houses,kievskiy_vokzal,Киевский вокзал,59.0,1.0,Киевский вокзал,True
+POI_048,houses,ansambl-kolokolni-ivan-velikiy,"Ансамбль колокольни ""Иван Великий""",27.0,0.7,Колокольня Ивана Великого,True
+POI_049,houses,stantsiya-arbatskaya,Станция метро «Арбатская» Арбатско-Покровской линии,189.0,0.9,Арбатская,True
+POI_051,houses,gostinitsa_ukraina,Гостиница «Рэдиссон Ройал» — Бывшая гостиница «Украина»,80.0,0.9,Украина,True
+POI_052,places,aleksandrovskiy_sad,Александровский сад,133.0,1.0,Александровский сад,True
+POI_054,houses,senat,Сенат,20.0,0.9,Сенатский дворец,True
+POI_055,houses,stantsiya-metro-mayakovskaya,Станция метро «Маяковская»,40.0,0.9,Маяковская,True
+POI_056,houses,danilovskiy_monastyr,Данилов монастырь,182.0,1.0,Данилов монастырь,True
+POI_057,houses,stantsiya-metro-vorobevy-gory,Станция метро «Воробьевы горы»,172.0,0.9,Воробьёвы горы,True
+POI_058,houses,khlebnyy-dom,Хлебный дом. Усадьба Царицыно,130.0,0.9,Царицыно (дворцово-парковый ансамбль),True
+POI_059,houses,stanciya-metro-sokolniki-bkl,Станция метро «Сокольники» (БКЛ),62.0,0.9,Сокольники,True
+POI_060,houses,stadion-dinamo,ВТБ-Арена — Стадион «Динамо»,97.0,0.9,Динамо,True
+POI_061,houses,kazanskiy_vokzal,Казанский вокзал,36.0,1.0,Казанский вокзал,True
+POI_062,houses,stantsiya-metro-kievskaya-koltsevaya,Станция метро «Киевская» (кольцевая),80.0,0.9,Киевская,True
+POI_063,monuments,pamyatnik-mininu-i-pozharskomu,Памятник Минину и Пожарскому,12.0,1.0,Памятник Минину и Пожарскому,True
+POI_064,houses,teremnoy-dvorets,Теремной дворец,4.0,1.0,Теремной дворец,True
+POI_066,places,lubyanskaya-ploshchad,Лубянская площадь,12.0,1.0,Лубянская площадь,True
+POI_067,places,manezhnaya_ploshchad,Манежная площадь,58.0,1.0,Манежная площадь,True
+POI_070,houses,stadion-dinamo,ВТБ-Арена — Стадион «Динамо»,224.0,0.9,Динамо,True
+POI_071,houses,bolshoy-kremlevskiy-dvorets,Большой Кремлёвский дворец — Императорские покои,18.0,0.9,Государственный Кремлёвский дворец,False
+POI_072,houses,krymskiy_most,Крымский мост,37.0,1.0,Крымский мост,True
+POI_073,houses,granovitaya-palata,Грановитая палата,16.0,1.0,Грановитая палата,True
+POI_074,museums,tsentralnyy_muzey_vooruzhennykh_sil_rossiyskoy_federatsii,Центральный музей Вооруженных Сил Российской Федерации,29.0,0.9,Центральный музей Вооружённых Сил,True
+POI_075,places,bolotnaya-ploschad,Болотная площадь,29.0,1.0,Болотная площадь,True
+POI_076,museums,patriarshiy_dvorets,Патриарший дворец,3.0,0.9,Патриарший дворец и церковь Двенадцати апостолов,True
+POI_077,houses,arsenal,Арсенал,57.0,0.9,Арсенал Московского Кремля,True
+POI_078,monuments,monument-v-chest-pokoriteley-kosmosa-s-pamyatnikom-k-e-tsiolkovskomu,Монумент «Покорителям космоса» с памятником К.Э. Циолковскому,10.0,0.9,монумент «Покорителям космоса»,True
+POI_079,museums,tserkov_rizpolozheniya,Церковь Ризположения,21.0,0.98,Церковь Ризоположения,True
+POI_081,places,kremlyevskaya-naberezhnaya,Кремлёвская набережная,53.0,0.72,Кремлёвская стена,False
+POI_082,houses,kukhnya-grafov-sheremetevykh-v-kuskovo,Кухня графов Шереметевых в «Кусково»,100.0,0.9,Кусково,False
+POI_083,places,gauk-poklonnaya-gora-park-pobedy,ГАУК «Поклонная гора» (Парк Победы),247.0,0.9,Поклонная гора,True
+POI_084,houses,bmgt,Большой Московский цирк,11.0,1.0,Большой Московский Государственный цирк,True
+POI_085,houses,manezh,Манеж,16.0,1.0,Манеж,True
+POI_086,places,park_zaryade_,Парк «Зарядье»,115.0,1.0,парк «Зарядье»,True
+POI_088,houses,teatr-vakhtangova,Театр Вахтангова,10.0,0.84,Государственный академический театр имени Е. Вахтангова,True
+POI_089,houses,glavnoe_zdanie_mgu,Главное здание МГУ,50.0,1.0,Главное здание МГУ,True
+POI_090,houses,gostinitsa-leningradskaya,Гостиница «Ленинградская»,7.0,0.72,Hilton Moscow Leningradskaya,True
+POI_091,houses,gostinitsa-natsional,Гостиница «Националь»,26.0,1.0,Гостиница Националь,True
+POI_093,houses,troitskaya-bashnya,Троицкая башня,10.0,1.0,Троицкая башня,True
+POI_094,houses,vysotka-na-kotelnicheskoy-naberezhnoy,Высотка на Котельнической набережной,105.0,0.81,Жилой дом на Котельнической набережной,True
+POI_095,houses,simonov-monastyr,Симонов монастырь,18.0,1.0,Симонов монастырь,True
+POI_096,houses,tserkov-vozneseniya-gospodnya-ansambl-usadby-kolomenskoe,"Церковь Вознесения Господня, ансамбль усадьбы Коломенское",30.0,0.8,Церковь Вознесения Господня в Коломенском,True
+POI_097,museums,muzey-usadba-ostankino,Музей-усадьба «Останкино»,49.0,0.9,Останкино,True
+POI_098,houses,sobor_bogoyavleniya_v_elokhove,Богоявленский собор в Елохове,46.0,1.0,Богоявленский собор в Елохове,True
+POI_099,houses,vysotka-na-kudrinskoy-ploshchadi,Высотка на Кудринской площади,46.0,0.77,Жилой дом на Кудринской площади,True
+POI_100,houses,poteshnyy-dvorets,Потешный дворец,11.0,1.0,Потешный дворец,True
+POI_101,houses,voskresenskie-iverskie-vorota,Воскресенские (Иверские) ворота,6.0,1.0,Воскресенские ворота,True
+POI_103,houses,khoralnaya_sinagoga,Хоральная синагога,7.0,1.0,Московская хоральная синагога,True
+POI_104,places,teatralnaya_ploshchad,Театральная площадь,46.0,1.0,Театральная площадь,True
+POI_106,houses,muzykalnyy_teatr_im_stanislavskogo_i_nemirovicha_danchenko,Музыкальный театр им. Станиславского и Немировича-Данченко,11.0,0.86,Московский академический музыкальный театр имени К. С. Станиславского и Вл. И. Немировича-Данченко,True
+POI_109,museums,politekhnicheskiy_muzey,Политехнический музей,9.0,1.0,Политехнический музей в Москве,True
+POI_111,houses,bolshoy-moskvoretskiy-most,Большой Москворецкий мост с дополненной реальностью,115.0,0.9,Большой Москворецкий мост,True
+POI_112,houses,dom-pashkova,Дом Пашкова,49.0,1.0,Дом Пашкова,True
+POI_113,houses,pushkinskaya_ploshchad,Пушкинская площадь,14.0,1.0,Пушкинская площадь,True
+POI_114,houses,gostinitsa-metropol,«Метрополь» с дополненной реальностью,46.0,0.9,Метрополь,True
+POI_115,houses,moskovskiy-tsirk-yu-nikulina,Московский цирк Никулина на Цветном бульваре,16.0,1.0,Московский цирк Никулина на Цветном бульваре,True
+POI_116,houses,novospasskiy__monastyr,Новоспасский монастырь. Церковь Знамения,22.0,0.9,Новоспасский монастырь,True
+POI_117,houses,khram-sv-klimenta,Церковь Святого Климента Папы Римского,14.0,0.74,Храм священномученика Климента папы Римского,True
+POI_119,houses,dom_myasoedova,Дом Мясоедова,233.0,0.7,Дом Союзов,False
+POI_120,museums,garage,Музей современного искусства «Гараж»,2.0,1.0,Музей современного искусства «Гараж»,True
+POI_124,houses,ansambl_spaso_andronikova_monastyrya,Ансамбль Спасо-Андроникова монастыря,23.0,0.68,Андроников монастырь,True
+POI_125,houses,tserkov-pokrova-bogomateri-v-filyakh,Церковь Покрова Пресвятой Богородицы в Филях,6.0,0.89,Церковь Покрова в Филях,True
+POI_126,museums,muzey_pobedy,Музей Победы,28.0,1.0,Музей Победы,True
+POI_127,museums,memorialnyy-muzey-kosmonavtiki,Московский Музей космонавтики,81.0,1.0,Музей космонавтики,True
+POI_128,houses,kamennyy_most,Большой Каменный мост,24.0,1.0,Большой Каменный мост,True
+POI_129,houses,triumfalnaya_arka,Триумфальная арка,24.0,1.0,Триумфальная арка,True
+POI_131,museums,evreyskiy_muzey_i_tsentr_tolerantnosti,Еврейский музей и центр толерантности,77.0,1.0,Еврейский музей и центр толерантности,True
+POI_132,houses,teatr_lenkom,Театр «Ленком Марка Захарова»,25.0,0.9,Ленком,True
+POI_133,houses,gostinitsa_pekin,Гостиница «Пекин»,6.0,0.9,"Пекин (гостиница, Москва)",True
+POI_134,houses,patriarshie_prudy,Патриаршие пруды,18.0,1.0,Патриаршие пруды,True
+POI_135,houses,zoologicheskiy_muzey,Зоологический музей,16.0,0.9,Зоологический музей Московского государственного университета,True
+POI_136,houses,zdanie-mida,Здание Министерства иностранных дел,68.0,0.91,Здание Министерства иностранных дел России,True
+POI_137,houses,krasnye-vorota,Воссозданные Красные ворота,77.0,0.72,Высотное здание на площади Красных Ворот,False
+POI_138,museums,bunker_42_na_taganke,Музей Холодной войны «Бункер-42»,6.0,0.9,Музей холодной войны,True
+POI_139,houses,gostinitsa_shevaldysheva,Гостиница Шевалдышева,116.0,0.67,Гостиница «Центральная»,False
+POI_142,houses,teatr-imeni-mossoveta,Театр имени Моссовета,91.0,1.0,Театр имени Моссовета,True
+POI_144,houses,cerkov-vseh-svyatyh-na-kulishkah,Церковь Всех Святых на Кулишках,29.0,1.0,Церковь Всех Святых на Кулишках,True
+POI_145,houses,petrovskiy_putevoy_dvorets,Петровский путевой дворец,39.0,1.0,Петровский путевой дворец,True
+POI_146,houses,vysoko_petrovskiy_monastyr,Высоко-Петровский монастырь,70.0,1.0,Высоко-Петровский монастырь,True
+POI_147,houses,tsentralnyy-akademicheskiy-teatr-sovetskoy-armii,Центральный Академический театр Российской Армии,41.0,1.0,Центральный академический театр Российской армии,True
+POI_148,houses,tserkov-nikoly-v-khamovnikakh,Храм святителя Николая в Хамовниках,0.0,0.7,Храм Николая Чудотворца в Хамовниках,True
+POI_151,museums,muzey_moskvy,Музей Москвы,113.0,1.0,Музей Москвы,True
+POI_152,houses,zdanie-byvshego-kinoteatra-kolizey,Театр «Современник» - Здание бывшего кинотеатра «Колизей»,18.0,0.9,Современник,True
+POI_153,houses,krasnyy-oktyabr,Кондитерская фабрика «Красный Октябрь» — бывшая фабрика «Эйнем»,26.0,0.9,Красный Октябрь,True
+POI_155,houses,-teatr-paradiz-teatr-im-mayakovskogo,«Театр Парадиз» — Театр им. Вл. Маяковского,48.0,0.62,Московский академический театр имени Владимира Маяковского,True
+POI_156,houses,taynitskaya-bashnya,Тайницкая башня,194.0,0.64,Тайницкий сад,False
+POI_157,houses,tsentrosoyuz,Здание бывшего Центросоюза (ныне ЦСУ СССР),51.0,0.82,Здание Центросоюза,True
+POI_158,places,khitrovskaya_ploshchad_,Хитровская площадь,146.0,1.0,Хитровская площадь,True
+POI_160,places,triumfalnaya_ploshchad,Триумфальная площадь,67.0,1.0,Триумфальная площадь,True
+POI_162,houses,usadba-lazarevykh,Усадьба Лазаревых. Лазаревский институт восточных языков,32.0,0.9,Лазаревский институт восточных языков,True
+POI_164,houses,zolotaya-tsaritsyna-palata,Золотая Царицына палата,131.0,1.0,Золотая царицына палата,True
+POI_165,places,staraya_ploshchad,Старая площадь,10.0,1.0,Старая площадь,True
+POI_166,houses,teatr_ermolovoy,Театр Ермоловой,16.0,0.6,Московский драматический театр имени М. Н. Ермоловой,True
+POI_167,houses,tserkov_ivana_voina_1709_1717_gg_arkh_i_p_zarudnyy_ograda_1754_g,Храм Иоанна Воина на Якиманке,31.0,1.0,Церковь Иоанна Воина,True
+POI_168,houses,osobnyak-n-a-vtorova-ili-spaso-khaus,"Особняк Н.А. Второва, или Спасо-хаус",42.0,0.9,Спасо-хаус,True
+POI_169,houses,krk-kreml-v-izmaylovo,КРК «Кремль в Измайлово»,10.0,0.9,Кремль в Измайлово,True
+POI_170,houses,tserkov_voskreseniya_khristova_v_kadashakh,Церковь Воскресения Христова в Кадашах,6.0,0.88,Храм Воскресения Христова в Кадашах,True
+POI_171,houses,sretenskiy-monastyr,Сретенский ставропигиальный мужской монастырь,22.0,0.62,Сретенский монастырь,True
+POI_172,houses,zaikonospasskiy_monastyr,Заиконоспасский монастырь,168.0,0.67,Богоявленский монастырь (Москва),False
+POI_176,houses,tserkov_troitsy_v_nikitnikakh,Церковь Троицы в Никитниках,18.0,1.0,Церковь Троицы в Никитниках,True
+POI_177,houses,ivanovskiy_monastyr,Ивановский монастырь,16.0,0.72,Иоанно-Предтеченский монастырь,True
+POI_179,museums,muzeon,Парк искусств МУЗЕОН,114.0,1.0,Парк искусств «Музеон»,True
+POI_181,houses,marfo-mariinskaya-obitel,Марфо-Мариинская обитель,22.0,1.0,Марфо-Мариинская обитель,True
+POI_182,houses,tserkov-rozhdestva-bogoroditsy-v-putinkakh,Церковь Рождества Богородицы в Путинках,15.0,1.0,Церковь Рождества Богородицы в Путинках,True
+POI_183,houses,tserkov-vladimira-v-starykh-sadekh,Церковь Владимира Равноапостольного в Старых Садах,4.0,0.69,Церковь Святого Владимира в Старых Садех,True
+POI_185,houses,dom-aksakova,Дом Аксакова,90.0,0.62,Дом Мельникова,False
+POI_187,houses,dom_narkomfina,Дом Наркомфина,9.0,1.0,Дом Наркомфина,True
+POI_189,museums,gosudarstvennyy_nauchno_issledovatelskiy_muzey_arkhitektury_imeni_a_v_shchuseva,Государственный научно-исследовательский музей архитектуры имени А. В. Щусева,17.0,0.9,Музей архитектуры имени А. В. Щусева,True
+POI_191,houses,teatr_satiry,Московский академический театр Сатиры,11.0,0.9,Театр сатиры (Москва),True
+POI_192,museums,bulgakovmuseum,Музей М.А. Булгакова,31.0,0.84,Государственный музей имени М. А. Булгакова в Москве,True
+POI_193,houses,stantsiya-metro-tsvetnoy-bulvar,Станция метро «Цветной бульвар»,156.0,0.9,Цветной бульвар,False
+POI_195,monuments,pamyatnik-yuriyu-dolgorukomu,Памятник Юрию Долгорукому,5.0,1.0,Памятник Юрию Долгорукому,True
+POI_198,houses,kutafya-bashnya,Кутафья башня,6.0,1.0,Кутафья башня,True
+POI_200,houses,patriarshiy-most,Патриарший мост,32.0,1.0,Патриарший мост,True
+POI_201,places,stoleshnikov_pereulok_,Столешников переулок,160.0,1.0,Столешников переулок,True
+POI_202,places,povarskaya_ulitsa,Поварская улица,144.0,1.0,Поварская улица,True
+POI_203,houses,tserkov_sofii_premudrosti_bozhiey,Церковь Софии Премудрости Божией ,6.0,0.64,Церковь Софии в Средних Садовниках,True
+POI_206,houses,tserkov-bolshoe-voznesenie,Церковь «Большое Вознесение»,37.0,0.9,Большое Вознесение,True
+POI_207,monuments,pamyatnik-a-s-pushkinu,Памятник А.С. Пушкину,3.0,0.98,Памятник А. С. Пушкину,True
+POI_208,places,arbatskaya_ploshchad,Арбатская площадь,38.0,1.0,Арбатская площадь,True
+POI_209,houses,rozhdestvenskiy_monastyr,Рождественский монастырь,60.0,1.0,Рождественский монастырь,True
+POI_210,houses,pokrovskiy_monastyr,Покровский монастырь,79.0,1.0,Покровский монастырь,True
+POI_211,places,neskuchnyy_sad,Нескучный сад,122.0,1.0,Нескучный сад,True
+POI_212,museums,muzey_pobedy,Музей Победы,186.0,0.61,Парк Победы,False
+POI_213,houses,sandunovskie-bani,Сандуновские бани,21.0,1.0,Сандуновские бани,True
+POI_214,places,ulitsa_prechistenka,Улица Пречистенка,120.0,1.0,улица Пречистенка,True
+POI_216,places,chistye-prudy,Чистые пруды,71.0,1.0,Чистые пруды,True
+POI_217,houses,petrovskiy_passazh,Петровский пассаж,13.0,1.0,Петровский пассаж,True
+POI_219,places,sad_ermitazh_," Сад ""Эрмитаж""",69.0,1.0,Сад «Эрмитаж»,True
+POI_220,places,kamergerskiy_pereulok,Камергерский переулок,23.0,1.0,Камергерский переулок,True
+POI_221,houses,gostinyy_dvor,Гостиный двор,20.0,0.9,Старый Гостиный двор,True
+POI_222,houses,krutitskoe_podvore,Крутицкое подворье,131.0,1.0,Крутицкое подворье,True
+POI_223,houses,yaroslavskiy-vokzal,Ярославский вокзал,25.0,1.0,Ярославский вокзал,True
+POI_224,museums,dom_muzey_v_m_vasnetsova,Дом-музей В. М. Васнецова,4.0,1.0,Дом-музей В. М. Васнецова,True
+POI_225,houses,tsentralnyy-dom-literatorov-im-a-a-fadeeva,Центральный Дом литераторов им. А.А.Фадеева,19.0,0.9,Центральный дом литераторов,True
+POI_226,places,tverskaya-ulitsa,Тверская улица,144.0,0.9,Тверская улица 14,False
+POI_227,places,myasnitskaya_ulitsa,Мясницкая улица,196.0,1.0,Мясницкая улица,True
+POI_228,houses,lefortovskiy-dvorets,Лефортовский дворец,36.0,1.0,Лефортовский дворец,True
+POI_229,houses,konyushnya-usadby-kuzminki,Конюшня усадьбы Кузьминки,59.0,0.9,Кузьминки (усадьба),False
+POI_230,houses,magazin-chay-kofe,Чайный дом купца С.В. Перлова на Мясницкой улице,15.0,0.65,Чайный дом на Мясницкой,True
