@@ -10,3 +10,9 @@ env/
 *.log
 
 *:Zone.Identifier
+
+# сервис
+.env
+.venv/
+*.db
+.pytest_cache/
