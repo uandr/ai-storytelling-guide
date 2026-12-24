@@ -41,6 +41,6 @@ def list_predictions(
 
 def delete_predictions(session: Session) -> int:
     session.execute(delete(PredictionScore))
-    deleted = session.execute(delete(Prediction)).rowcount
+    deleted = session.connection().execute(delete(Prediction)).rowcount
     session.commit()
     return deleted

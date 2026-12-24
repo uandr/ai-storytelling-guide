@@ -16,7 +16,8 @@ MAX_INT = 2**31 - 1  # верхняя граница целых чисел в Po
 @router.post("/forward", tags=["Модель"], summary="Определить темы фрагмента")
 def forward(body: ForwardRequest, session: SessionDep, classifier: ClassifierDep) -> PredictionResponse:
     """Возвращает темы, которым подходит фрагмент, и сохраняет результат в историю."""
-    return predictions.classify_and_save(session, classifier, body.text)
+    prediction = predictions.classify_and_save(session, classifier, body.text)
+    return PredictionResponse.model_validate(prediction)
 
 
 @router.get("/history", tags=["История"], summary="История предсказаний, новые сверху")
@@ -30,7 +31,7 @@ def history(
     items, total = repository.list_predictions(
         session, topic=topic, model_version=model_version, limit=limit, offset=offset
     )
-    return HistoryPage(total=total, limit=limit, offset=offset, items=items)
+    return HistoryPage(total=total, limit=limit, offset=offset, items=[HistoryItem.model_validate(item) for item in items])
 
 
 @router.get(
@@ -43,7 +44,7 @@ def history_item(session: SessionDep, prediction_id: Annotated[int, Path(gt=0, l
     prediction = repository.get_prediction(session, prediction_id)
     if prediction is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Запись не найдена")
-    return prediction
+    return HistoryItem.model_validate(prediction)
 
 
 @router.delete(

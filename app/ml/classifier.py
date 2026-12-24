@@ -4,7 +4,7 @@ import json
 from dataclasses import dataclass
 from pathlib import Path
 
-import onnxruntime as ort
+import onnxruntime as ort  # type: ignore[import-untyped]
 
 from app.ml.tokenizer import PAD_ID, UNK_ID, encode, tokenize
 from app.ml.topics import TOPICS

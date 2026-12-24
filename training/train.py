@@ -16,10 +16,10 @@ import numpy as np
 import onnxruntime as ort
 import pandas as pd
 import torch
-import torch.nn as nn
 from navec import Navec
 from sklearn.metrics import average_precision_score, f1_score
 from sklearn.model_selection import GroupShuffleSplit
+from torch import nn
 
 from app.ml.tokenizer import MAX_LEN, encode, tokenize
 from app.ml.topics import TOPICS
