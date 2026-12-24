@@ -1,0 +1,68 @@
+{
+  "version": "textcnn-v1",
+  "architecture": "TextCNN поверх эмбеддингов navec",
+  "max_words": 160,
+  "topics": [
+    {
+      "name": "история",
+      "threshold": 0.35
+    },
+    {
+      "name": "архитектура",
+      "threshold": 0.55
+    },
+    {
+      "name": "искусство",
+      "threshold": 0.6
+    },
+    {
+      "name": "литература",
+      "threshold": 0.6
+    },
+    {
+      "name": "музыка",
+      "threshold": 0.8
+    },
+    {
+      "name": "театр и кино",
+      "threshold": 0.95
+    },
+    {
+      "name": "наука и технологии",
+      "threshold": 0.65
+    },
+    {
+      "name": "военная история",
+      "threshold": 0.15
+    },
+    {
+      "name": "религия",
+      "threshold": 0.4
+    },
+    {
+      "name": "природа",
+      "threshold": 0.85
+    },
+    {
+      "name": "городская жизнь и быт",
+      "threshold": 0.6
+    },
+    {
+      "name": "люди и биографии",
+      "threshold": 0.95
+    },
+    {
+      "name": "легенды и тайны",
+      "threshold": 0.95
+    },
+    {
+      "name": "спорт",
+      "threshold": 0.8
+    }
+  ],
+  "test_metrics": {
+    "macro_ap": 0.731,
+    "macro_f1": 0.663,
+    "micro_f1": 0.751
+  }
+}
