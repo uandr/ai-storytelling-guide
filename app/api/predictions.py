@@ -31,7 +31,9 @@ def history(
     items, total = repository.list_predictions(
         session, topic=topic, model_version=model_version, limit=limit, offset=offset
     )
-    return HistoryPage(total=total, limit=limit, offset=offset, items=[HistoryItem.model_validate(item) for item in items])
+    return HistoryPage(
+        total=total, limit=limit, offset=offset, items=[HistoryItem.model_validate(item) for item in items]
+    )
 
 
 @router.get(

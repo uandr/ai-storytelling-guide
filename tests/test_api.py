@@ -53,8 +53,16 @@ def test_forward_marks_long_text_as_truncated(client):
 
 @pytest.mark.parametrize(
     "payload",
-    [{}, {"text": ""}, {"text": "   "}, {"text": 5}, {"text": "only english"}, {"text": "храм\x00"},
-     {"text": "а" * 10_001}, {"text": MUSIC, "extra": 1}],
+    [
+        {},
+        {"text": ""},
+        {"text": "   "},
+        {"text": 5},
+        {"text": "only english"},
+        {"text": "храм\x00"},
+        {"text": "а" * 10_001},
+        {"text": MUSIC, "extra": 1},
+    ],
 )
 def test_forward_rejects_bad_input(client, payload):
     assert client.post("/forward", json=payload).status_code == 422

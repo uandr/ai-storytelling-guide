@@ -155,8 +155,13 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     serving = ServingModel(model).eval()
     torch.onnx.export(
-        serving, (x[:2],), OUT / "model.onnx", input_names=["tokens"], output_names=["scores"],
-        dynamic_shapes=({0: torch.export.Dim("batch")},), external_data=False,
+        serving,
+        (x[:2],),
+        OUT / "model.onnx",
+        input_names=["tokens"],
+        output_names=["scores"],
+        dynamic_shapes=({0: torch.export.Dim("batch")},),
+        external_data=False,
     )
     (OUT / "vocab.txt").write_text("\n".join(vocab), encoding="utf-8")
 
