@@ -32,3 +32,10 @@ class InfoResponse(BaseModel):
 
 class HealthResponse(BaseModel):
     status: Literal["ok"] = "ok"
+
+
+class StatsResponse(BaseModel):
+    total_calls: int
+    sample_size: int
+    p50_ms: float | None
+    p95_ms: float | None

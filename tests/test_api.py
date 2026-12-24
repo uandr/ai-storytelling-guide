@@ -152,3 +152,16 @@ def test_history_and_deletion_survive_restart(client, auth_headers):
     with TestClient(create_app()) as restarted:
         assert restarted.get("/history").json()["total"] == 0
         assert restarted.get(f"/history/{saved['id']}").status_code == 404
+
+
+def test_stats_measures_only_forward(client, monkeypatch):
+    empty = client.get("/stats")
+    assert empty.status_code == 200
+    assert empty.json() == {"total_calls": 0, "sample_size": 0, "p50_ms": None, "p95_ms": None}
+
+    ticks = iter([1.0, 1.125, 2.0, 2.375])
+    monkeypatch.setattr("app.main.perf_counter", lambda: next(ticks))
+    forward(client, MUSIC)
+    assert client.post("/forward", json={}).status_code == 422
+    assert client.get("/health").status_code == 200
+    assert client.get("/stats").json() == {"total_calls": 2, "sample_size": 2, "p50_ms": 250.0, "p95_ms": 362.5}
